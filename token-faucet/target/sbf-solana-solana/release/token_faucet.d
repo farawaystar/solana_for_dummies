@@ -1,0 +1,1 @@
+/Users/mansoorsm/Crypto/Solana-Workspace/solana_for_dummies/token-faucet/target/sbf-solana-solana/release/token_faucet.so: /Users/mansoorsm/Crypto/Solana-Workspace/solana_for_dummies/token-faucet/src/lib.rs

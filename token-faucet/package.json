@@ -1,0 +1,19 @@
+{
+  "name": "token-faucet-client",
+  "version": "0.1.0",
+  "description": "TypeScript client for the Token Faucet Solana program",
+  "main": "client.ts",
+  "scripts": {
+    "start": "ts-node client.ts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.0",
+    "@solana/web3.js": "^1.93.2",
+    "borsh": "^0.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

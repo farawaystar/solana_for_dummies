@@ -1,0 +1,26 @@
+# Node modules and build artifacts
+node_modules/
+dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# Solana keypairs and secrets
+*.json
+!package.json
+!tsconfig.json
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Misc
+.DS_Store
+.idea/
+.vscode/
+
+# Ignore faucet config and test wallets
+faucet-config-keypair.json
+mint-wallet.json

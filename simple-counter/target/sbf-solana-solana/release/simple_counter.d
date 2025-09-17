@@ -1,0 +1,1 @@
+/Users/mansoorsm/Crypto/Solana-Workspace/solana_for_dummies/simple-counter/target/sbf-solana-solana/release/simple_counter.so: /Users/mansoorsm/Crypto/Solana-Workspace/solana_for_dummies/simple-counter/src/lib.rs

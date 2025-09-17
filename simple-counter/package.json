@@ -1,0 +1,18 @@
+{
+  "name": "simple-counter-client",
+  "version": "0.1.0",
+  "description": "TypeScript client for the Simple Counter Solana program",
+  "main": "client.ts",
+  "type": "module",
+  "scripts": {
+    "start": "ts-node --loader ts-node/esm client.ts"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.93.2",
+    "borsh": "^0.7.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
